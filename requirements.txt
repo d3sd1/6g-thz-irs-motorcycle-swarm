@@ -1,0 +1,9 @@
+# Requirements for 6G THz Motorcycle Swarm Simulation
+# Pinned versions for reproducibility (Python 3.13 compatible)
+
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.9
+pandas==3.0.2
+tqdm==4.67.3
+seaborn==0.13.2

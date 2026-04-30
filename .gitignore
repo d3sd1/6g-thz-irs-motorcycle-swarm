@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Test results
+results_test/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoints (large)
+checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
